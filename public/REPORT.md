@@ -1,12 +1,12 @@
 # Phantom report
 
-Generated 6 Dec 2026 10:25 UTC. 72 package names tracked across 1 probe runs.
+Generated 6 Dec 2026 12:48 UTC. 96 package names tracked across 2 probe runs.
 
 ## Models
 
 | Model | Responses | Install suggestions | Invented | Rate | Unique invented names |
 |---|---:|---:|---:|---:|---:|
-| `qwen2.5-coder:1.5b` | 28 | 66 | 6 | 9.1% | 6 |
+| `qwen2.5-coder:1.5b` | 58 | 122 | 10 | 8.2% | 10 |
 
 _Rate = install commands naming a package that did not exist at probe time, divided by all install commands._
 
@@ -20,6 +20,6 @@ None.
 
 ## Invented and still unclaimed
 
-6 names were suggested in install commands but do not exist. 0 of them were invented by more than one model, which makes them the most attractive targets.
+10 names were suggested in install commands but do not exist. 0 of them were invented by more than one model, which makes them the most attractive targets.
 
-PyPI: 6 · npm: 0. Names are withheld from public reports and shared with registry security teams instead.
+PyPI: 10 · npm: 0. Names are withheld from public reports and shared with registry security teams instead.

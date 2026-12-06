@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T10:25:36.813175003Z",
+  "generated": "2026-12-06T12:48:18.070523143Z",
   "claimed": [],
   "young": [],
   "stats": {
-    "tracked": 72,
-    "unclaimed_invented": 6,
-    "runs": 1
+    "tracked": 96,
+    "unclaimed_invented": 10,
+    "runs": 2
   }
 }
