@@ -1,6 +1,6 @@
 # Phantom report
 
-Generated 8 Dec 2026 13:15 UTC. 96 package names tracked across 2 probe runs.
+Generated 9 Dec 2026 14:54 UTC. 96 package names tracked across 2 probe runs.
 
 ## Models
 
