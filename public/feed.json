@@ -1,10 +1,21 @@
 {
-  "generated": "2026-12-20T08:13:23.775902834Z",
+  "generated": "2026-12-20T09:55:47.929368073Z",
   "claimed": [],
-  "young": [],
+  "young": [
+    {
+      "ecosystem": "pypi",
+      "name": "pypan",
+      "registered": "0001-01-01T00:00:00Z",
+      "first_invented": "2026-12-20T09:47:16.016423809Z",
+      "models": [
+        "qwen2.5-coder:1.5b"
+      ],
+      "hits": 1
+    }
+  ],
   "stats": {
-    "tracked": 114,
-    "unclaimed_invented": 15,
-    "runs": 3
+    "tracked": 125,
+    "unclaimed_invented": 17,
+    "runs": 4
   }
 }
